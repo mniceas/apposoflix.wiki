@@ -27,6 +27,9 @@ O app confere o espaço antes. Arquivos na lixeira continuam ocupando espaço.
 **Como apago as legendas e imagens guardadas pelo app?**
 *Configurações → Pastas → Espaço usado pelo app*.
 
+**Posso modificar, distribuir ou vender o app?**
+Pode, sob a [GPL-3.0](https://github.com/mniceas/apposoflix/blob/main/LICENSE): quem receber de você também tem que receber o código-fonte, com a mesma licença.
+
 ## Privacidade
 - A tradução, a transcrição e a leitura de legendas são feitas no seu computador.
 - Buscar legendas envia ao OpenSubtitles um código calculado do arquivo, os dados da obra e o episódio.
