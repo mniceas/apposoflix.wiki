@@ -1,0 +1,14 @@
+### ApposoFlix
+- [[Home]]
+- [[Instalação]]
+- [[Primeiros passos]]
+- [[Faixas e idiomas]]
+- [[Buscar e sincronizar legendas]]
+- [[Traduzir e transcrever]]
+- [[Organizar para o Jellyfin]]
+- [[Formatos e compressão]]
+- [[Configurações]]
+- [[Atalhos de teclado]]
+- [[Dúvidas e problemas]]
+
+[Baixar](https://github.com/mniceas/apposoflix/releases/latest) · [Relatar problema](https://github.com/mniceas/apposoflix/issues)
