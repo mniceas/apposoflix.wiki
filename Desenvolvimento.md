@@ -31,5 +31,7 @@ O ApposoFlix é [GPL-3.0](https://github.com/mniceas/apposoflix/blob/main/LICENS
 | [SVT-AV1](https://gitlab.com/AOMediaCodec/SVT-AV1) | BSD |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | MIT |
 | [Tesseract](https://github.com/tesseract-ocr/tesseract) | Apache 2.0 |
+| [Leptonica](https://github.com/DanBloomberg/leptonica) | BSD |
+| [NumPy](https://numpy.org) | BSD |
 
 O endereço e a versão do código de cada programa compilado no pacote estão na [receita do Flatpak](https://github.com/mniceas/apposoflix/blob/main/packaging/io.github.mniceas.ApposoFlix.yml).

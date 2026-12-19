@@ -2,7 +2,7 @@ Tudo roda **no seu computador**: o áudio e as legendas não são enviados para 
 
 Os comandos estão no botão direito dos vídeos:
 
-![Menu do botão direito](https://raw.githubusercontent.com/mniceas/apposoflix/v0.6.0/docs/screenshots/menu.png)
+![Menu do botão direito](https://raw.githubusercontent.com/mniceas/apposoflix/main/docs/screenshots/menu.png)
 
 | O vídeo tem | Use |
 |---|---|
@@ -14,7 +14,7 @@ Os comandos estão no botão direito dos vídeos:
 A tradução é sempre para português do Brasil, o único idioma em que foi testada.
 
 ## Modelos de tradução
-![Modelo de tradução nas configurações](https://raw.githubusercontent.com/mniceas/apposoflix/v0.6.0/docs/screenshots/traducao.png)
+![Modelo de tradução nas configurações](https://raw.githubusercontent.com/mniceas/apposoflix/main/docs/screenshots/traducao.png)
 
 **Basta o recomendado**, `translategemma:4b`, o mais leve. Os outros ficam atrás de *Mostrar outros modelos* e nenhum é instalado sem você pedir.
 

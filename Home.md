@@ -1,12 +1,14 @@
+![Logo do ApposoFlix](https://raw.githubusercontent.com/mniceas/apposoflix/main/icons/png/128x128/apposoflix.png)
+
 *Facilite sua vida e assista suas coisas na paz.*
 
-O **ApposoFlix** junta legendas e escolhe os áudios de **uma temporada inteira de uma vez**, gerando MKV ou MP4 prontos para o Jellyfin, sem recomprimir o áudio.
+Para **séries, filmes, animes, doramas, desenhos** e o que mais você tiver em vídeo: o **ApposoFlix** junta legendas, escolhe os áudios e organiza **tudo de uma vez**, de um filme só a uma coleção inteira. Gera MKV ou MP4 prontos para o seu programa de mídia (Jellyfin, Plex, Emby, Kodi) ou para qualquer player, sem recomprimir o áudio.
 
-![Temporada aberta no ApposoFlix](https://raw.githubusercontent.com/mniceas/apposoflix/v0.6.0/docs/screenshots/janela.png)
+![Temporada aberta no ApposoFlix](https://raw.githubusercontent.com/mniceas/apposoflix/main/docs/screenshots/janela.png)
 
 ## Por onde começar
 1. [[Instalação]]
-2. [[Primeiros passos]]: da pasta baixada até o Jellyfin
+2. [[Primeiros passos]]: da pasta baixada até a biblioteca
 3. [[Configurações]]: chaves, bibliotecas e idiomas
 
 ## Guias
@@ -15,7 +17,8 @@ O **ApposoFlix** junta legendas e escolhe os áudios de **uma temporada inteira 
 | [[Faixas e idiomas]] | Manter, ordenar, padrão, forçada, aplicar a todos |
 | [[Buscar e sincronizar legendas]] | OpenSubtitles, sincronia automática, cenas cortadas |
 | [[Traduzir e transcrever]] | Legenda em português feita no seu computador |
-| [[Organizar para o Jellyfin]] | Pastas, nomes, bibliotecas, `[tmdbid-…]` |
+| [[Organizar a biblioteca]] | Programa de mídia, pastas, nomes, `[tmdbid-…]` |
+| [[Verificar os vídeos]] | Achar e corrigir problemas nos vídeos que você já tem |
 | [[Formatos e compressão]] | MKV × MP4, AV1 |
 | [[Atalhos de teclado]] | A lista completa |
 | [[Dúvidas e problemas]] | Perguntas comuns, privacidade, como relatar um erro |
@@ -23,4 +26,4 @@ O **ApposoFlix** junta legendas e escolhe os áudios de **uma temporada inteira 
 
 > As telas desta wiki usam títulos fictícios, vídeos de teste e um pôster desenhado.
 
-Esta wiki descreve a versão **0.6.0**. Este produto usa a API do TMDB, mas não é endossado nem certificado pelo TMDB.
+Esta wiki descreve a versão **0.6.1**. Este produto usa o TMDB e as APIs do TMDB, mas não é endossado, certificado nem aprovado de outra forma pelo TMDB.

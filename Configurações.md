@@ -1,4 +1,4 @@
-![Configurações, seção Status](https://raw.githubusercontent.com/mniceas/apposoflix/v0.6.0/docs/screenshots/config.png)
+![Configurações, seção Status](https://raw.githubusercontent.com/mniceas/apposoflix/main/docs/screenshots/config.png)
 
 **Aplicar** grava e já vale, sem fechar a janela. **OK** grava e fecha. **Cancelar** descarta só o que mudou depois do último *Aplicar*.
 
@@ -7,7 +7,7 @@
 | **Status** | O que está pronto e o que falta |
 | **Geral** | Notificação ao terminar, aviso de placa ou processador ocupado, exportar e importar |
 | **Idiomas e legendas** | Ordem dos idiomas, SDH, sincronia sozinha, áudio padrão, idioma dos metadados |
-| **Pastas** | Bibliotecas do Jellyfin, pasta inicial, espaço usado pelo app |
+| **Pastas** | Programa de mídia, bibliotecas, pasta inicial, espaço usado pelo app |
 | **Novas abas** | Com que opções de saída uma aba começa |
 | **Contas e chaves (API)** | OpenSubtitles e TMDB |
 | **Tradução e transcrição** | Modelos |
