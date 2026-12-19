@@ -10,5 +10,6 @@
 - [[Configurações]]
 - [[Atalhos de teclado]]
 - [[Dúvidas e problemas]]
+- [[Desenvolvimento]]
 
 [Baixar](https://github.com/mniceas/apposoflix/releases/latest) · [Relatar problema](https://github.com/mniceas/apposoflix/issues)

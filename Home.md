@@ -19,6 +19,7 @@ O **ApposoFlix** junta legendas e escolhe os áudios de **uma temporada inteira 
 | [[Formatos e compressão]] | MKV × MP4, AV1 |
 | [[Atalhos de teclado]] | A lista completa |
 | [[Dúvidas e problemas]] | Perguntas comuns, privacidade, como relatar um erro |
+| [[Desenvolvimento]] | Código-fonte, testes, pacotes e licenças |
 
 > As telas desta wiki usam títulos fictícios, vídeos de teste e um pôster desenhado.
 

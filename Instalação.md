@@ -25,13 +25,7 @@ A transcrição pede um processador com AVX2 (a maioria desde 2013).
 
 Em **Configurações → Status** dá para ver o que já está pronto.
 
-## Rodar do código-fonte
-```
-sudo dnf install ffmpeg python3-pyside6 python3-numpy tesseract-libs tesseract-langpack-eng
-git clone https://github.com/mniceas/apposoflix
-cd apposoflix
-python3 -m apposoflix
-```
-
 ## Conferir o download
 Cada release traz a soma SHA-256 dos arquivos. Compare com `sha256sum nome-do-arquivo`.
+
+Para rodar do código-fonte, veja [[Desenvolvimento]].
