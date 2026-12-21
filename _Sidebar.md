@@ -1,5 +1,6 @@
 ### ApposoFlix
 - [[Home]]
+- [[Novidades]]
 - [[Instalação]]
 - [[Primeiros passos]]
 - [[Faixas e idiomas]]
