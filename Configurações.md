@@ -6,12 +6,15 @@
 |---|---|
 | **Status** | O que está pronto e o que falta |
 | **Geral** | Notificação ao terminar, aviso de placa ou processador ocupado, procurar versão nova ao abrir, exportar e importar |
+| **Aparência** | Modo de cor (igual ao sistema, claro, escuro, ou claro de dia e escuro à noite), esquema de cores (o do sistema, o do ApposoFlix ou um tema conhecido: Dracula, Catppuccin, Nord, Gruvbox, Solarized, Tokyo Night, Rosé Pine, One, Everforest, Kanagawa, além de Alto contraste e Negativo; todos têm versão clara e escura), cor de destaque e estilo dos controles (Union, Breeze, Darkly, Fusion) |
 | **Idiomas e legendas** | Ordem dos idiomas, SDH, sincronia sozinha, áudio padrão, descobrir o idioma do áudio pelo som, idioma dos metadados |
 | **Pastas** | Programa de mídia, bibliotecas, pasta inicial, espaço usado pelo app |
 | **Novas abas** | Com que opções de saída uma aba começa |
 | **Contas e chaves (API)** | OpenSubtitles, TMDB e SubDL |
-| **Tradução e transcrição** | Modelos |
+| **Tradução e transcrição** | Modelos e extras opcionais (instalar e remover) |
 | **Atalhos de teclado** | Todos podem ser trocados |
+
+![Esquemas de cores em Configurações, Aparência](https://raw.githubusercontent.com/mniceas/apposoflix/main/docs/screenshots/aparencia.png)
 
 ## Chave do TMDB (pôster, nomes e pastas)
 1. Crie uma conta grátis em [themoviedb.org](https://www.themoviedb.org).
@@ -33,4 +36,4 @@ Ao abrir, o app confere sozinho as contas pela internet, em segundo plano e no m
 As chaves ficam no arquivo de configurações, legível só pela sua conta, sem criptografia. A senha só é gravada se você marcar *Lembrar a senha*.
 
 ## Levar para outro computador
-*Geral → Exportar…* gera um arquivo com idiomas, pastas, opções, modelo, avisos e atalhos. Contas, senhas e chaves **não** entram.
+*Geral → Exportar…* gera um arquivo com idiomas, pastas, opções, modelo, avisos, aparência e atalhos. Contas, senhas e chaves **não** entram.
